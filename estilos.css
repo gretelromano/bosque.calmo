@@ -1,0 +1,105 @@
+body{
+  margin:0;
+  background-color:rgba(250,249,245,1);   /* paper */
+  color:rgba(61,63,50,1);                 /* ink-900 */
+  font-family:"Archivo",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  line-height:1.6;
+}
+
+img{max-width:100%;height:auto;display:block}
+.object-fit-cover{object-fit:cover}
+.object-fit-contain{object-fit:contain}
+
+/* Tipografía y enlaces */
+h1,h2,h3,h4{color:rgba(61,63,50,1);margin-top:0}
+.lead{color:rgba(104,109,84,1)}           /* ink-700 */
+a{color:rgba(89,110,69,1);text-decoration:none}          /* brand-600 */
+a:hover,a:focus{color:rgba(78,98,61,1);text-decoration:underline} /* brand-700 */
+
+/* Header / Navbar */
+header{background:rgba(255,255,255,1);border-bottom:1px solid rgba(0,0,0,.08)}
+.logo-img{max-width:220px;height:auto}
+@media (max-width:991.98px){.logo-img{max-width:180px}}
+.navbar .nav-link{color:rgba(61,63,50,1);font-weight:500}
+.navbar .nav-link:hover,.navbar .nav-link:focus{color:rgba(89,110,69,1)}
+.navbar .nav-link.active{color:rgba(89,110,69,1)}
+
+/* Botones */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.65rem 1rem;border-radius:.65rem;border:1px solid transparent
+}
+.btn-brand{
+  background-color:rgba(89,110,69,1);border-color:rgba(89,110,69,1);color:#fff
+}
+.btn-brand:hover,.btn-brand:focus{
+  background-color:rgba(78,98,61,1);border-color:rgba(78,98,61,1);color:#fff
+}
+.btn-outline-brand{
+  background:transparent;border-color:rgba(89,110,69,1);color:rgba(89,110,69,1)
+}
+.btn-outline-brand:hover,.btn-outline-brand:focus{
+  background-color:rgba(89,110,69,1);border-color:rgba(89,110,69,1);color:#fff
+}
+
+/* Acento Lavanda */
+.btn-lavanda{
+  background-color:rgba(122,106,160,1);border-color:rgba(122,106,160,1);color:#fff
+}
+.btn-lavanda:hover,.btn-lavanda:focus{
+  background-color:rgba(109,92,153,1);border-color:rgba(109,92,153,1);color:#fff
+}
+.bg-lavanda{background-color:rgba(244,241,248,1)!important}
+.text-lavanda{color:rgba(122,106,160,1)!important}
+.border-lavanda{border-color:rgba(122,106,160,1)!important}
+.divider-lavanda{height:2px;background-color:rgba(122,106,160,1);border:0;border-radius:2px}
+
+/* Secciones y utilidades */
+.bg-brand-subtle{background-color:rgba(244,246,241,1)!important} /* brand-50 */
+section{background-clip:padding-box}
+/* detalle: primera sección con borde inferior lavanda si usa .border-bottom */
+main > section.border-bottom{border-color:rgba(122,106,160,1)!important}
+
+/* Tarjetas e imágenes legibles */
+.card{
+  border:1px solid rgba(0,0,0,.08);
+  border-radius:.75rem;overflow:hidden;background:rgba(255,255,255,1)
+}
+.card .card-img-top{width:100%;height:clamp(180px,22vw,240px);object-fit:cover}
+.card .card-body{padding:1rem}
+.card .h5{margin:0 0 .25rem;color:rgba(61,63,50,1)}
+
+/* Grid de productos / galería */
+.catalogo-grid{
+  display:grid;gap:1rem;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  align-items:stretch
+}
+.product-card{
+  border:1px solid rgba(0,0,0,.08);
+  border-radius:.75rem;background:rgba(255,255,255,1);
+  display:flex;flex-direction:column;overflow:hidden
+}
+.product-img{width:100%;height:clamp(170px,22vw,210px);object-fit:cover}
+.product-title{font-size:1.05rem;font-weight:600;margin:0 0 .25rem;color:rgba(61,63,50,1)}
+.product-note{font-size:.95rem;color:rgba(104,109,84,1)}
+.product-actions{display:flex;gap:.5rem;margin-top:auto;padding:0 1rem 1rem}
+
+/* Imágenes de sección (hero, nosotros, etc.) */
+.section-img{max-width:960px;margin:clamp(1rem,4vw,2rem) auto}
+.section-img img{width:100%;height:auto}
+
+/* Contenedor mapa / media embebida */
+.map-wrap{
+  max-width:640px;margin:1.5rem auto;
+  border:1px solid rgba(0,0,0,.08);border-radius:.75rem;overflow:hidden;background:rgba(255,255,255,1)
+}
+.map-wrap img,.map-wrap iframe{width:100%;height:auto;border:0}
+
+/* Footer */
+footer{background:rgba(255,255,255,1);border-top:1px solid rgba(0,0,0,.08)}
+footer .nav .nav-link{color:rgba(104,109,84,1)}
+footer .nav .nav-link:hover{color:rgba(78,98,61,1)}
+footer small{color:rgba(104,109,84,1)}
+
+/* Accesibilidad: skip link */
